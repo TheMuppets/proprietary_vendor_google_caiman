@@ -1,5 +1,5 @@
 
-naf2_no¬‘¦¦
+naf2_noèÒ¼±
 mdafmamdafmapx"q)
 #carrier_nr_availabilities_int_array:
 cellular_usage_setting_int$

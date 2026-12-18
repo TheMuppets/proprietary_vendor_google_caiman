@@ -294,7 +294,7 @@
   spi_mode=0
   spi_word_size=8
   cs_gpio=67
-  cs_clock_delay_us=1
+  cs_clock_delay_us=10
   gesture_type=3
   intr_id=14
   intr_type=1

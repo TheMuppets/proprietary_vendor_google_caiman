@@ -528,6 +528,18 @@
           }
         }
       ]
+    },
+    {
+      "Name": "SystemUIMemoryHighLimit",
+      "Actions": [
+        {
+          "Name": "SetAttribute",
+          "Params": {
+            "Name": "MemHigh",
+            "Value": "300M"
+          }
+        }
+      ]
     }
   ],
   "AggregateProfiles": [
